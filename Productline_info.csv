@@ -1,0 +1,2001 @@
+Productline_ID,Category,Region,Product_Line
+1,R&D,Europe,Software
+2,Operations,Europe,Furniture
+3,R&D,North America,Electronics
+4,Sales,South America,Healthcare
+5,Marketing,Africa,Healthcare
+6,R&D,Africa,Software
+7,R&D,Asia-Pacific,Clothing
+8,Marketing,Africa,Healthcare
+9,R&D,Asia-Pacific,Furniture
+10,Operations,Africa,Electronics
+11,Sales,Africa,Healthcare
+12,R&D,Africa,Clothing
+13,Operations,Africa,Software
+14,R&D,Europe,Healthcare
+15,R&D,Africa,Healthcare
+16,Sales,Europe,Furniture
+17,R&D,Africa,Healthcare
+18,R&D,Africa,Electronics
+19,R&D,South America,Healthcare
+20,Sales,North America,Healthcare
+21,R&D,Africa,Clothing
+22,R&D,Africa,Software
+23,Sales,Europe,Healthcare
+24,Operations,Asia-Pacific,Healthcare
+25,R&D,North America,Healthcare
+26,Sales,Africa,Furniture
+27,R&D,Africa,Software
+28,R&D,Africa,Healthcare
+29,R&D,Africa,Clothing
+30,R&D,Africa,Healthcare
+31,HR,Europe,Electronics
+32,Operations,Europe,Healthcare
+33,Operations,Europe,Healthcare
+34,R&D,Africa,Software
+35,R&D,Africa,Clothing
+36,Marketing,Europe,Furniture
+37,Marketing,Africa,Healthcare
+38,HR,South America,Clothing
+39,R&D,North America,Software
+40,Sales,Asia-Pacific,Electronics
+41,R&D,Europe,Clothing
+42,R&D,Africa,Furniture
+43,Marketing,Asia-Pacific,Electronics
+44,Sales,Africa,Electronics
+45,HR,North America,Healthcare
+46,R&D,South America,Software
+47,Marketing,North America,Healthcare
+48,R&D,North America,Healthcare
+49,Sales,Africa,Software
+50,HR,Africa,Furniture
+51,Operations,Africa,Electronics
+52,Operations,North America,Healthcare
+53,R&D,Africa,Furniture
+54,R&D,Africa,Software
+55,R&D,Europe,Furniture
+56,Marketing,Africa,Clothing
+57,Marketing,Africa,Software
+58,R&D,Africa,Clothing
+59,Sales,North America,Furniture
+60,Operations,Asia-Pacific,Electronics
+61,R&D,Africa,Electronics
+62,R&D,Europe,Clothing
+63,HR,Europe,Healthcare
+64,R&D,Africa,Healthcare
+65,R&D,Africa,Electronics
+66,HR,Europe,Clothing
+67,Sales,Europe,Electronics
+68,R&D,North America,Furniture
+69,R&D,Africa,Clothing
+70,Sales,Africa,Software
+71,R&D,North America,Healthcare
+72,R&D,Asia-Pacific,Healthcare
+73,R&D,North America,Healthcare
+74,R&D,Africa,Software
+75,Marketing,Africa,Healthcare
+76,R&D,Africa,Furniture
+77,Marketing,Africa,Clothing
+78,HR,Africa,Healthcare
+79,R&D,South America,Clothing
+80,Operations,North America,Healthcare
+81,Marketing,Europe,Electronics
+82,Sales,Africa,Furniture
+83,R&D,Africa,Clothing
+84,Marketing,Asia-Pacific,Healthcare
+85,R&D,Africa,Healthcare
+86,R&D,Europe,Healthcare
+87,R&D,Europe,Healthcare
+88,R&D,South America,Electronics
+89,R&D,Africa,Healthcare
+90,Sales,Africa,Furniture
+91,HR,South America,Healthcare
+92,Sales,North America,Clothing
+93,Operations,Africa,Healthcare
+94,Sales,Asia-Pacific,Furniture
+95,R&D,Africa,Software
+96,Operations,Asia-Pacific,Healthcare
+97,Sales,Europe,Furniture
+98,Sales,North America,Healthcare
+99,Marketing,Africa,Electronics
+100,HR,Europe,Software
+101,R&D,Africa,Software
+102,Sales,North America,Healthcare
+103,Operations,Europe,Healthcare
+104,R&D,Europe,Electronics
+105,R&D,South America,Clothing
+106,R&D,South America,Software
+107,Sales,Europe,Clothing
+108,Operations,Africa,Healthcare
+109,HR,North America,Software
+110,Sales,North America,Electronics
+111,R&D,North America,Healthcare
+112,R&D,Europe,Clothing
+113,R&D,Asia-Pacific,Software
+114,Marketing,North America,Healthcare
+115,Marketing,Africa,Clothing
+116,Marketing,Africa,Healthcare
+117,Sales,Europe,Software
+118,R&D,Africa,Furniture
+119,Operations,North America,Electronics
+120,R&D,Asia-Pacific,Furniture
+121,R&D,Asia-Pacific,Electronics
+122,Operations,Africa,Healthcare
+123,Marketing,Africa,Healthcare
+124,Marketing,Africa,Clothing
+125,Marketing,Asia-Pacific,Healthcare
+126,HR,Asia-Pacific,Electronics
+127,R&D,Africa,Electronics
+128,R&D,South America,Electronics
+129,R&D,North America,Clothing
+130,R&D,Africa,Furniture
+131,HR,Europe,Software
+132,Sales,North America,Healthcare
+133,HR,Africa,Furniture
+134,R&D,Europe,Electronics
+135,R&D,Africa,Clothing
+136,Sales,North America,Healthcare
+137,Marketing,Africa,Electronics
+138,R&D,North America,Electronics
+139,Operations,Africa,Electronics
+140,R&D,Africa,Software
+141,R&D,North America,Clothing
+142,Marketing,Europe,Electronics
+143,R&D,Africa,Healthcare
+144,Marketing,Asia-Pacific,Healthcare
+145,Marketing,Africa,Clothing
+146,HR,Europe,Healthcare
+147,R&D,South America,Clothing
+148,R&D,South America,Healthcare
+149,R&D,North America,Healthcare
+150,Sales,Africa,Healthcare
+151,HR,Europe,Healthcare
+152,R&D,Africa,Healthcare
+153,R&D,Europe,Clothing
+154,HR,South America,Electronics
+155,R&D,North America,Software
+156,R&D,South America,Clothing
+157,Sales,South America,Electronics
+158,R&D,Africa,Electronics
+159,R&D,Asia-Pacific,Clothing
+160,Sales,South America,Electronics
+161,R&D,South America,Furniture
+162,Sales,Africa,Software
+163,Sales,Europe,Healthcare
+164,Sales,Africa,Healthcare
+165,R&D,Africa,Software
+166,Sales,Europe,Electronics
+167,Sales,Europe,Electronics
+168,R&D,Africa,Healthcare
+169,R&D,North America,Electronics
+170,Sales,Africa,Software
+171,R&D,Africa,Healthcare
+172,Marketing,North America,Healthcare
+173,R&D,Africa,Electronics
+174,HR,Europe,Clothing
+175,Sales,South America,Healthcare
+176,HR,Europe,Healthcare
+177,R&D,Africa,Electronics
+178,Sales,Africa,Clothing
+179,HR,North America,Clothing
+180,R&D,Asia-Pacific,Software
+181,Marketing,Europe,Software
+182,Operations,North America,Healthcare
+183,R&D,Asia-Pacific,Furniture
+184,R&D,Africa,Clothing
+185,R&D,North America,Electronics
+186,Operations,Asia-Pacific,Electronics
+187,R&D,Africa,Software
+188,R&D,Africa,Healthcare
+189,Marketing,Africa,Software
+190,R&D,Africa,Clothing
+191,R&D,North America,Healthcare
+192,Sales,Europe,Clothing
+193,HR,Europe,Healthcare
+194,Marketing,North America,Electronics
+195,R&D,North America,Healthcare
+196,R&D,Asia-Pacific,Furniture
+197,R&D,North America,Healthcare
+198,Marketing,Asia-Pacific,Clothing
+199,R&D,Africa,Healthcare
+200,R&D,Africa,Electronics
+201,Sales,North America,Healthcare
+202,Sales,Africa,Healthcare
+203,Sales,Africa,Software
+204,R&D,North America,Healthcare
+205,R&D,Asia-Pacific,Electronics
+206,HR,Africa,Furniture
+207,R&D,Africa,Healthcare
+208,R&D,Africa,Healthcare
+209,R&D,North America,Electronics
+210,HR,Africa,Healthcare
+211,R&D,Africa,Electronics
+212,R&D,North America,Furniture
+213,Operations,Africa,Software
+214,Operations,Africa,Healthcare
+215,R&D,North America,Healthcare
+216,Marketing,Asia-Pacific,Healthcare
+217,Sales,Africa,Software
+218,Marketing,Asia-Pacific,Clothing
+219,Operations,Africa,Software
+220,Operations,Europe,Software
+221,Sales,North America,Furniture
+222,HR,Africa,Healthcare
+223,R&D,Africa,Healthcare
+224,Marketing,North America,Clothing
+225,R&D,Europe,Healthcare
+226,R&D,Europe,Furniture
+227,Operations,Europe,Healthcare
+228,R&D,North America,Healthcare
+229,R&D,Africa,Healthcare
+230,Sales,South America,Healthcare
+231,Operations,South America,Electronics
+232,R&D,Europe,Furniture
+233,HR,South America,Healthcare
+234,Operations,North America,Electronics
+235,Sales,Africa,Healthcare
+236,Operations,North America,Healthcare
+237,R&D,Africa,Healthcare
+238,R&D,Africa,Software
+239,Operations,Africa,Electronics
+240,R&D,Europe,Electronics
+241,Sales,Africa,Clothing
+242,R&D,Africa,Clothing
+243,Sales,South America,Electronics
+244,R&D,Europe,Electronics
+245,R&D,North America,Electronics
+246,Operations,Asia-Pacific,Software
+247,Marketing,Africa,Electronics
+248,Marketing,Asia-Pacific,Healthcare
+249,HR,South America,Healthcare
+250,Sales,Africa,Software
+251,HR,Europe,Healthcare
+252,HR,Africa,Furniture
+253,R&D,Africa,Healthcare
+254,Sales,Europe,Healthcare
+255,Operations,Europe,Clothing
+256,R&D,Europe,Software
+257,R&D,Asia-Pacific,Clothing
+258,Operations,Africa,Electronics
+259,R&D,Africa,Electronics
+260,R&D,Africa,Software
+261,Sales,North America,Software
+262,Operations,South America,Healthcare
+263,Operations,Europe,Healthcare
+264,R&D,Europe,Software
+265,R&D,Africa,Software
+266,R&D,Asia-Pacific,Clothing
+267,R&D,Africa,Healthcare
+268,R&D,Africa,Software
+269,R&D,South America,Healthcare
+270,R&D,Africa,Electronics
+271,R&D,Africa,Furniture
+272,HR,Asia-Pacific,Healthcare
+273,R&D,Africa,Clothing
+274,Operations,North America,Healthcare
+275,Operations,Africa,Furniture
+276,Marketing,Africa,Healthcare
+277,R&D,Asia-Pacific,Clothing
+278,R&D,Africa,Clothing
+279,HR,Europe,Healthcare
+280,R&D,Africa,Software
+281,R&D,South America,Software
+282,Sales,Africa,Healthcare
+283,Marketing,North America,Clothing
+284,R&D,Europe,Electronics
+285,R&D,North America,Electronics
+286,R&D,Asia-Pacific,Healthcare
+287,Marketing,South America,Clothing
+288,Operations,Africa,Electronics
+289,Sales,Africa,Healthcare
+290,Marketing,North America,Furniture
+291,R&D,South America,Clothing
+292,Marketing,Africa,Clothing
+293,HR,Africa,Healthcare
+294,R&D,Africa,Healthcare
+295,Marketing,North America,Clothing
+296,R&D,Africa,Software
+297,R&D,North America,Healthcare
+298,Marketing,Africa,Healthcare
+299,Operations,Africa,Furniture
+300,R&D,Europe,Software
+301,R&D,Europe,Furniture
+302,R&D,North America,Furniture
+303,HR,Africa,Electronics
+304,R&D,Africa,Healthcare
+305,Operations,Africa,Electronics
+306,Marketing,Africa,Electronics
+307,Marketing,Africa,Healthcare
+308,Operations,Africa,Healthcare
+309,R&D,North America,Furniture
+310,R&D,South America,Clothing
+311,Operations,Africa,Healthcare
+312,R&D,Africa,Electronics
+313,Sales,North America,Healthcare
+314,HR,Africa,Healthcare
+315,Operations,North America,Healthcare
+316,R&D,Africa,Electronics
+317,R&D,Europe,Software
+318,R&D,North America,Healthcare
+319,Sales,Africa,Healthcare
+320,Marketing,Asia-Pacific,Healthcare
+321,Operations,North America,Healthcare
+322,R&D,Africa,Furniture
+323,R&D,Africa,Clothing
+324,R&D,Africa,Electronics
+325,R&D,Africa,Electronics
+326,R&D,Africa,Healthcare
+327,R&D,Africa,Healthcare
+328,Marketing,Africa,Healthcare
+329,HR,South America,Healthcare
+330,R&D,North America,Healthcare
+331,R&D,North America,Software
+332,R&D,Africa,Software
+333,Marketing,North America,Healthcare
+334,HR,South America,Software
+335,HR,Africa,Clothing
+336,HR,Africa,Healthcare
+337,R&D,Africa,Healthcare
+338,Sales,Europe,Electronics
+339,R&D,Africa,Furniture
+340,R&D,North America,Electronics
+341,R&D,North America,Healthcare
+342,Operations,Asia-Pacific,Clothing
+343,Marketing,North America,Healthcare
+344,HR,Asia-Pacific,Electronics
+345,Sales,North America,Healthcare
+346,R&D,Asia-Pacific,Electronics
+347,Sales,Europe,Healthcare
+348,Operations,South America,Clothing
+349,R&D,Africa,Software
+350,Operations,North America,Software
+351,Sales,Africa,Clothing
+352,Sales,South America,Electronics
+353,R&D,Europe,Electronics
+354,R&D,South America,Healthcare
+355,R&D,North America,Healthcare
+356,R&D,Africa,Clothing
+357,R&D,North America,Electronics
+358,HR,Africa,Electronics
+359,R&D,North America,Healthcare
+360,R&D,Africa,Healthcare
+361,Marketing,Africa,Electronics
+362,R&D,Asia-Pacific,Software
+363,Sales,Europe,Software
+364,HR,North America,Clothing
+365,Operations,South America,Healthcare
+366,Operations,South America,Clothing
+367,Sales,Africa,Furniture
+368,Sales,Africa,Clothing
+369,R&D,Asia-Pacific,Healthcare
+370,Sales,North America,Healthcare
+371,R&D,Europe,Clothing
+372,R&D,South America,Electronics
+373,R&D,South America,Software
+374,R&D,Europe,Software
+375,R&D,North America,Furniture
+376,Operations,Europe,Furniture
+377,Operations,Africa,Healthcare
+378,R&D,Africa,Furniture
+379,R&D,Africa,Clothing
+380,Marketing,Africa,Electronics
+381,HR,Africa,Healthcare
+382,R&D,North America,Clothing
+383,HR,Africa,Furniture
+384,Operations,Africa,Electronics
+385,Sales,Europe,Electronics
+386,Marketing,North America,Electronics
+387,R&D,North America,Healthcare
+388,HR,North America,Healthcare
+389,Sales,Africa,Electronics
+390,R&D,South America,Software
+391,HR,Europe,Healthcare
+392,Marketing,North America,Clothing
+393,Marketing,Africa,Healthcare
+394,R&D,Asia-Pacific,Healthcare
+395,Operations,Africa,Software
+396,R&D,South America,Healthcare
+397,R&D,Africa,Healthcare
+398,Operations,South America,Healthcare
+399,Marketing,Europe,Healthcare
+400,Marketing,South America,Healthcare
+401,R&D,Africa,Clothing
+402,R&D,Africa,Software
+403,Sales,North America,Furniture
+404,R&D,Africa,Electronics
+405,R&D,Africa,Electronics
+406,Sales,Europe,Clothing
+407,Marketing,Europe,Healthcare
+408,R&D,Africa,Electronics
+409,Marketing,South America,Healthcare
+410,R&D,Africa,Software
+411,Sales,South America,Software
+412,R&D,North America,Healthcare
+413,R&D,Europe,Healthcare
+414,Sales,Africa,Software
+415,R&D,Africa,Healthcare
+416,R&D,North America,Electronics
+417,R&D,South America,Electronics
+418,Sales,Europe,Software
+419,R&D,Asia-Pacific,Electronics
+420,Marketing,Africa,Software
+421,Operations,South America,Software
+422,Marketing,Africa,Healthcare
+423,R&D,North America,Electronics
+424,R&D,Europe,Software
+425,R&D,North America,Clothing
+426,HR,Africa,Software
+427,R&D,Africa,Healthcare
+428,Sales,Europe,Furniture
+429,Operations,Europe,Electronics
+430,Marketing,Africa,Software
+431,R&D,Asia-Pacific,Electronics
+432,R&D,North America,Electronics
+433,R&D,Asia-Pacific,Clothing
+434,HR,North America,Furniture
+435,R&D,South America,Software
+436,HR,South America,Software
+437,HR,North America,Clothing
+438,R&D,Africa,Electronics
+439,HR,Africa,Healthcare
+440,Marketing,Africa,Software
+441,HR,Africa,Healthcare
+442,Sales,North America,Clothing
+443,Sales,Africa,Electronics
+444,R&D,Africa,Clothing
+445,Marketing,Africa,Healthcare
+446,R&D,Africa,Software
+447,HR,Africa,Electronics
+448,Marketing,Africa,Healthcare
+449,Marketing,North America,Healthcare
+450,Sales,Europe,Healthcare
+451,Sales,Asia-Pacific,Clothing
+452,Sales,Asia-Pacific,Healthcare
+453,R&D,South America,Furniture
+454,Operations,North America,Healthcare
+455,HR,Europe,Healthcare
+456,Sales,Africa,Healthcare
+457,Operations,Africa,Clothing
+458,R&D,Africa,Electronics
+459,R&D,Africa,Software
+460,R&D,Europe,Furniture
+461,R&D,North America,Healthcare
+462,Marketing,Africa,Healthcare
+463,Marketing,Asia-Pacific,Healthcare
+464,Marketing,North America,Healthcare
+465,Operations,North America,Software
+466,HR,Africa,Healthcare
+467,Sales,Africa,Software
+468,Marketing,Africa,Healthcare
+469,Sales,North America,Clothing
+470,Sales,Africa,Clothing
+471,R&D,Africa,Clothing
+472,HR,Asia-Pacific,Healthcare
+473,Sales,North America,Healthcare
+474,Marketing,Africa,Furniture
+475,R&D,Asia-Pacific,Healthcare
+476,Marketing,Africa,Clothing
+477,Operations,North America,Software
+478,Sales,Africa,Electronics
+479,R&D,North America,Healthcare
+480,R&D,South America,Healthcare
+481,R&D,Asia-Pacific,Clothing
+482,Sales,Africa,Clothing
+483,R&D,Africa,Software
+484,Sales,Africa,Healthcare
+485,Sales,South America,Healthcare
+486,R&D,Africa,Electronics
+487,R&D,North America,Healthcare
+488,Sales,Africa,Clothing
+489,HR,Asia-Pacific,Clothing
+490,HR,Asia-Pacific,Electronics
+491,Operations,Europe,Healthcare
+492,HR,Africa,Software
+493,Operations,Europe,Healthcare
+494,R&D,Africa,Clothing
+495,Sales,Asia-Pacific,Furniture
+496,Marketing,Europe,Healthcare
+497,Marketing,Africa,Software
+498,R&D,Africa,Clothing
+499,R&D,North America,Software
+500,R&D,Asia-Pacific,Electronics
+501,Sales,Africa,Software
+502,Operations,Africa,Electronics
+503,R&D,North America,Software
+504,Marketing,Africa,Healthcare
+505,R&D,Africa,Healthcare
+506,R&D,Europe,Software
+507,Marketing,Europe,Software
+508,R&D,North America,Electronics
+509,Marketing,Asia-Pacific,Software
+510,R&D,Africa,Healthcare
+511,R&D,Africa,Electronics
+512,Operations,North America,Electronics
+513,Marketing,Asia-Pacific,Furniture
+514,R&D,Europe,Healthcare
+515,R&D,South America,Clothing
+516,R&D,North America,Furniture
+517,Sales,Africa,Software
+518,R&D,Africa,Healthcare
+519,Marketing,North America,Healthcare
+520,HR,South America,Furniture
+521,R&D,North America,Healthcare
+522,HR,Africa,Healthcare
+523,R&D,Asia-Pacific,Electronics
+524,Sales,Africa,Electronics
+525,HR,Africa,Electronics
+526,Marketing,Africa,Healthcare
+527,R&D,Africa,Healthcare
+528,Sales,Africa,Healthcare
+529,R&D,Africa,Software
+530,Operations,South America,Electronics
+531,Sales,South America,Clothing
+532,R&D,North America,Software
+533,R&D,Europe,Clothing
+534,Marketing,Africa,Electronics
+535,Marketing,Asia-Pacific,Healthcare
+536,Sales,North America,Clothing
+537,R&D,North America,Healthcare
+538,Marketing,Asia-Pacific,Electronics
+539,Sales,South America,Healthcare
+540,HR,Africa,Healthcare
+541,R&D,North America,Healthcare
+542,HR,Europe,Clothing
+543,Sales,North America,Software
+544,Operations,Asia-Pacific,Clothing
+545,R&D,Africa,Software
+546,Operations,South America,Clothing
+547,Sales,North America,Healthcare
+548,Marketing,Africa,Electronics
+549,R&D,Africa,Electronics
+550,R&D,Africa,Furniture
+551,R&D,Europe,Furniture
+552,Operations,Africa,Healthcare
+553,Sales,Africa,Healthcare
+554,Sales,Africa,Electronics
+555,Marketing,Africa,Electronics
+556,R&D,Africa,Clothing
+557,R&D,Africa,Healthcare
+558,R&D,Africa,Electronics
+559,Marketing,Asia-Pacific,Software
+560,R&D,South America,Electronics
+561,Operations,South America,Healthcare
+562,Sales,Africa,Electronics
+563,R&D,Africa,Software
+564,R&D,South America,Furniture
+565,R&D,Asia-Pacific,Clothing
+566,Marketing,North America,Clothing
+567,R&D,Africa,Healthcare
+568,Marketing,North America,Electronics
+569,R&D,South America,Healthcare
+570,Sales,North America,Clothing
+571,Marketing,Africa,Software
+572,Marketing,Asia-Pacific,Healthcare
+573,Sales,Europe,Healthcare
+574,R&D,Africa,Clothing
+575,R&D,South America,Clothing
+576,Operations,Africa,Electronics
+577,Operations,South America,Healthcare
+578,R&D,Asia-Pacific,Electronics
+579,Sales,Africa,Healthcare
+580,Marketing,North America,Healthcare
+581,HR,Asia-Pacific,Healthcare
+582,R&D,Africa,Healthcare
+583,R&D,South America,Software
+584,Marketing,Africa,Healthcare
+585,Sales,South America,Healthcare
+586,Operations,Asia-Pacific,Furniture
+587,Sales,Africa,Software
+588,HR,Europe,Healthcare
+589,R&D,Asia-Pacific,Software
+590,Operations,Africa,Software
+591,HR,Europe,Clothing
+592,Marketing,Asia-Pacific,Electronics
+593,R&D,Africa,Healthcare
+594,R&D,Africa,Electronics
+595,HR,Europe,Electronics
+596,R&D,Africa,Electronics
+597,Operations,Africa,Clothing
+598,Sales,Asia-Pacific,Software
+599,R&D,Asia-Pacific,Clothing
+600,Operations,Africa,Healthcare
+601,R&D,Africa,Clothing
+602,R&D,North America,Healthcare
+603,Sales,Africa,Software
+604,HR,Africa,Software
+605,Marketing,Africa,Healthcare
+606,Sales,Europe,Electronics
+607,Sales,Africa,Electronics
+608,HR,Africa,Software
+609,Marketing,Asia-Pacific,Clothing
+610,Marketing,Asia-Pacific,Healthcare
+611,Sales,Africa,Healthcare
+612,Operations,North America,Software
+613,Operations,Africa,Software
+614,Marketing,Africa,Healthcare
+615,HR,Africa,Clothing
+616,R&D,South America,Software
+617,Sales,Africa,Furniture
+618,HR,Africa,Electronics
+619,Operations,Africa,Furniture
+620,Operations,Europe,Furniture
+621,Operations,Africa,Electronics
+622,Sales,North America,Furniture
+623,R&D,Africa,Electronics
+624,R&D,Africa,Healthcare
+625,HR,North America,Software
+626,Sales,Europe,Clothing
+627,Marketing,Asia-Pacific,Healthcare
+628,R&D,North America,Electronics
+629,Operations,Europe,Electronics
+630,R&D,Asia-Pacific,Healthcare
+631,Sales,North America,Healthcare
+632,Sales,Africa,Electronics
+633,HR,Asia-Pacific,Electronics
+634,Sales,Africa,Software
+635,Marketing,Africa,Healthcare
+636,R&D,Africa,Software
+637,R&D,Africa,Electronics
+638,Marketing,North America,Software
+639,R&D,Asia-Pacific,Electronics
+640,Operations,Europe,Healthcare
+641,R&D,Africa,Healthcare
+642,Marketing,Africa,Software
+643,Marketing,Africa,Clothing
+644,R&D,Africa,Electronics
+645,Marketing,North America,Healthcare
+646,Sales,North America,Healthcare
+647,HR,Africa,Healthcare
+648,R&D,Europe,Software
+649,R&D,North America,Clothing
+650,HR,Africa,Healthcare
+651,R&D,North America,Furniture
+652,Marketing,Africa,Electronics
+653,Operations,South America,Clothing
+654,Operations,South America,Furniture
+655,R&D,Asia-Pacific,Clothing
+656,Sales,Africa,Furniture
+657,HR,Africa,Healthcare
+658,Sales,Africa,Healthcare
+659,HR,North America,Electronics
+660,Sales,Africa,Furniture
+661,R&D,South America,Healthcare
+662,R&D,Asia-Pacific,Electronics
+663,Sales,Africa,Furniture
+664,R&D,Africa,Clothing
+665,R&D,North America,Healthcare
+666,Operations,Europe,Healthcare
+667,Marketing,Africa,Software
+668,Marketing,Asia-Pacific,Healthcare
+669,R&D,Europe,Healthcare
+670,HR,Asia-Pacific,Software
+671,R&D,Africa,Electronics
+672,R&D,South America,Clothing
+673,R&D,South America,Clothing
+674,Operations,North America,Electronics
+675,R&D,Africa,Healthcare
+676,R&D,Africa,Software
+677,Sales,Africa,Software
+678,R&D,North America,Software
+679,R&D,Europe,Clothing
+680,R&D,Africa,Healthcare
+681,Sales,South America,Healthcare
+682,Marketing,North America,Healthcare
+683,HR,Europe,Clothing
+684,Operations,Europe,Furniture
+685,HR,Africa,Electronics
+686,R&D,Africa,Electronics
+687,Marketing,North America,Furniture
+688,Operations,South America,Healthcare
+689,Sales,Asia-Pacific,Furniture
+690,R&D,North America,Clothing
+691,Marketing,Africa,Clothing
+692,R&D,Africa,Electronics
+693,Sales,North America,Software
+694,R&D,Europe,Healthcare
+695,R&D,South America,Electronics
+696,Marketing,Africa,Healthcare
+697,HR,Africa,Electronics
+698,HR,Europe,Healthcare
+699,Sales,Asia-Pacific,Software
+700,HR,Europe,Furniture
+701,Operations,Africa,Healthcare
+702,R&D,South America,Healthcare
+703,Marketing,Asia-Pacific,Furniture
+704,Sales,Asia-Pacific,Healthcare
+705,R&D,Europe,Healthcare
+706,R&D,North America,Healthcare
+707,Operations,Africa,Healthcare
+708,R&D,Africa,Software
+709,Sales,Europe,Healthcare
+710,Marketing,North America,Clothing
+711,Operations,South America,Healthcare
+712,Marketing,North America,Healthcare
+713,Operations,North America,Electronics
+714,R&D,Africa,Furniture
+715,R&D,Africa,Healthcare
+716,R&D,North America,Software
+717,Sales,Africa,Healthcare
+718,Marketing,North America,Clothing
+719,Marketing,Africa,Healthcare
+720,Marketing,Asia-Pacific,Clothing
+721,R&D,Europe,Healthcare
+722,Operations,Asia-Pacific,Clothing
+723,R&D,South America,Furniture
+724,R&D,Africa,Electronics
+725,R&D,Africa,Healthcare
+726,R&D,North America,Furniture
+727,R&D,South America,Healthcare
+728,R&D,Africa,Software
+729,R&D,North America,Software
+730,Sales,Asia-Pacific,Healthcare
+731,R&D,Africa,Software
+732,R&D,Africa,Healthcare
+733,R&D,Asia-Pacific,Healthcare
+734,Sales,Asia-Pacific,Healthcare
+735,HR,Europe,Electronics
+736,R&D,South America,Electronics
+737,Marketing,Africa,Healthcare
+738,Sales,Africa,Electronics
+739,Sales,Europe,Furniture
+740,R&D,Africa,Electronics
+741,Sales,Africa,Clothing
+742,R&D,Asia-Pacific,Electronics
+743,Operations,Africa,Healthcare
+744,R&D,Africa,Healthcare
+745,R&D,Africa,Electronics
+746,R&D,Africa,Furniture
+747,R&D,Africa,Healthcare
+748,HR,Africa,Healthcare
+749,Sales,South America,Software
+750,Sales,Africa,Healthcare
+751,HR,South America,Healthcare
+752,R&D,Asia-Pacific,Clothing
+753,R&D,North America,Clothing
+754,R&D,Europe,Clothing
+755,Marketing,Asia-Pacific,Healthcare
+756,HR,Asia-Pacific,Software
+757,R&D,North America,Software
+758,HR,Africa,Healthcare
+759,R&D,South America,Clothing
+760,R&D,Africa,Electronics
+761,R&D,Europe,Software
+762,Sales,Europe,Clothing
+763,R&D,Africa,Healthcare
+764,Marketing,Africa,Furniture
+765,R&D,Asia-Pacific,Healthcare
+766,Marketing,Africa,Healthcare
+767,R&D,Asia-Pacific,Electronics
+768,Sales,Africa,Electronics
+769,R&D,North America,Healthcare
+770,Marketing,North America,Electronics
+771,R&D,Africa,Healthcare
+772,Sales,North America,Healthcare
+773,R&D,North America,Electronics
+774,HR,North America,Healthcare
+775,HR,Africa,Clothing
+776,R&D,Europe,Healthcare
+777,R&D,Europe,Electronics
+778,Sales,Africa,Clothing
+779,Marketing,Africa,Furniture
+780,R&D,Europe,Software
+781,Marketing,Africa,Healthcare
+782,Operations,North America,Software
+783,Sales,South America,Furniture
+784,Sales,North America,Clothing
+785,Sales,Asia-Pacific,Software
+786,Sales,Africa,Furniture
+787,Marketing,Europe,Healthcare
+788,R&D,South America,Clothing
+789,HR,Africa,Healthcare
+790,Operations,Europe,Healthcare
+791,Marketing,North America,Electronics
+792,R&D,North America,Electronics
+793,Sales,Asia-Pacific,Clothing
+794,Operations,North America,Healthcare
+795,Marketing,Africa,Furniture
+796,R&D,Africa,Electronics
+797,R&D,North America,Software
+798,Marketing,Europe,Healthcare
+799,R&D,Europe,Healthcare
+800,Operations,Europe,Furniture
+801,R&D,North America,Furniture
+802,Marketing,Asia-Pacific,Furniture
+803,R&D,Europe,Healthcare
+804,R&D,Europe,Electronics
+805,HR,Europe,Healthcare
+806,R&D,Asia-Pacific,Software
+807,R&D,Europe,Healthcare
+808,Sales,North America,Clothing
+809,Operations,North America,Electronics
+810,Marketing,Africa,Furniture
+811,Operations,Africa,Healthcare
+812,R&D,North America,Software
+813,Marketing,Africa,Healthcare
+814,Marketing,Africa,Healthcare
+815,R&D,Europe,Software
+816,R&D,North America,Healthcare
+817,Marketing,Africa,Healthcare
+818,Operations,South America,Software
+819,R&D,Africa,Healthcare
+820,HR,Africa,Clothing
+821,Operations,South America,Software
+822,R&D,North America,Healthcare
+823,Sales,Asia-Pacific,Electronics
+824,Marketing,North America,Clothing
+825,R&D,Africa,Healthcare
+826,Marketing,Africa,Clothing
+827,Sales,Asia-Pacific,Clothing
+828,Sales,South America,Healthcare
+829,R&D,North America,Healthcare
+830,R&D,North America,Healthcare
+831,R&D,Africa,Furniture
+832,Marketing,Africa,Healthcare
+833,R&D,North America,Healthcare
+834,HR,Europe,Healthcare
+835,Sales,Africa,Furniture
+836,Sales,Asia-Pacific,Clothing
+837,R&D,Asia-Pacific,Healthcare
+838,Marketing,South America,Healthcare
+839,Sales,North America,Furniture
+840,Marketing,Asia-Pacific,Healthcare
+841,R&D,Europe,Healthcare
+842,Sales,Africa,Software
+843,R&D,South America,Healthcare
+844,HR,Europe,Healthcare
+845,Sales,Africa,Healthcare
+846,Operations,Africa,Software
+847,R&D,North America,Healthcare
+848,Marketing,Africa,Electronics
+849,R&D,Africa,Software
+850,Sales,Europe,Furniture
+851,Sales,Africa,Electronics
+852,R&D,North America,Software
+853,R&D,Africa,Healthcare
+854,R&D,Africa,Software
+855,R&D,Europe,Electronics
+856,Marketing,Africa,Healthcare
+857,R&D,North America,Clothing
+858,Operations,Europe,Electronics
+859,Sales,Africa,Furniture
+860,R&D,Africa,Software
+861,Sales,Africa,Electronics
+862,Sales,North America,Clothing
+863,HR,North America,Healthcare
+864,R&D,Africa,Healthcare
+865,R&D,North America,Furniture
+866,R&D,Asia-Pacific,Electronics
+867,Operations,North America,Clothing
+868,R&D,Africa,Electronics
+869,Marketing,North America,Clothing
+870,R&D,North America,Healthcare
+871,R&D,Africa,Electronics
+872,R&D,Africa,Healthcare
+873,R&D,Africa,Software
+874,R&D,Africa,Healthcare
+875,HR,North America,Healthcare
+876,Sales,North America,Healthcare
+877,Sales,Africa,Furniture
+878,R&D,North America,Healthcare
+879,R&D,South America,Healthcare
+880,Sales,Asia-Pacific,Furniture
+881,Operations,Europe,Electronics
+882,R&D,Asia-Pacific,Healthcare
+883,Marketing,North America,Electronics
+884,HR,Africa,Software
+885,Marketing,Africa,Healthcare
+886,Sales,Africa,Healthcare
+887,R&D,Africa,Electronics
+888,Marketing,Africa,Furniture
+889,Sales,Africa,Electronics
+890,Sales,North America,Healthcare
+891,R&D,Africa,Software
+892,Marketing,Africa,Clothing
+893,Operations,Africa,Electronics
+894,Marketing,Asia-Pacific,Electronics
+895,R&D,North America,Electronics
+896,R&D,Asia-Pacific,Clothing
+897,R&D,Asia-Pacific,Electronics
+898,Sales,North America,Healthcare
+899,Sales,Africa,Clothing
+900,Sales,North America,Healthcare
+901,Operations,Europe,Clothing
+902,Sales,Africa,Healthcare
+903,HR,Africa,Electronics
+904,Sales,North America,Healthcare
+905,R&D,Africa,Clothing
+906,Sales,Africa,Healthcare
+907,Marketing,Europe,Clothing
+908,Marketing,South America,Electronics
+909,R&D,Asia-Pacific,Furniture
+910,Sales,Europe,Healthcare
+911,R&D,Africa,Healthcare
+912,HR,Africa,Software
+913,R&D,North America,Electronics
+914,Marketing,Europe,Healthcare
+915,HR,Africa,Software
+916,Operations,Asia-Pacific,Electronics
+917,R&D,Africa,Healthcare
+918,Operations,Europe,Healthcare
+919,R&D,Europe,Clothing
+920,R&D,Africa,Furniture
+921,R&D,South America,Healthcare
+922,Marketing,Asia-Pacific,Healthcare
+923,Marketing,North America,Healthcare
+924,Sales,North America,Healthcare
+925,HR,North America,Healthcare
+926,Sales,Africa,Furniture
+927,Marketing,North America,Healthcare
+928,Sales,Asia-Pacific,Electronics
+929,HR,Africa,Healthcare
+930,Sales,South America,Software
+931,HR,Africa,Healthcare
+932,R&D,Europe,Electronics
+933,Marketing,Africa,Clothing
+934,R&D,Europe,Software
+935,Marketing,Asia-Pacific,Healthcare
+936,R&D,Europe,Healthcare
+937,R&D,South America,Electronics
+938,HR,Asia-Pacific,Clothing
+939,Sales,Africa,Electronics
+940,R&D,Africa,Electronics
+941,Sales,North America,Healthcare
+942,Marketing,North America,Clothing
+943,R&D,Asia-Pacific,Clothing
+944,R&D,Africa,Healthcare
+945,Sales,North America,Clothing
+946,Sales,North America,Healthcare
+947,R&D,Africa,Healthcare
+948,Operations,Africa,Electronics
+949,R&D,North America,Healthcare
+950,Operations,North America,Furniture
+951,Marketing,Europe,Healthcare
+952,Marketing,Africa,Healthcare
+953,R&D,Africa,Healthcare
+954,Sales,North America,Healthcare
+955,R&D,Africa,Healthcare
+956,Operations,South America,Electronics
+957,R&D,South America,Healthcare
+958,R&D,South America,Healthcare
+959,R&D,Europe,Furniture
+960,R&D,South America,Electronics
+961,R&D,Africa,Software
+962,Operations,North America,Electronics
+963,Operations,Africa,Furniture
+964,Marketing,South America,Software
+965,Sales,Europe,Healthcare
+966,Sales,Asia-Pacific,Furniture
+967,R&D,Europe,Software
+968,HR,North America,Software
+969,Marketing,North America,Electronics
+970,Marketing,Africa,Electronics
+971,Sales,Asia-Pacific,Clothing
+972,Operations,South America,Electronics
+973,R&D,North America,Electronics
+974,R&D,North America,Healthcare
+975,HR,North America,Furniture
+976,R&D,North America,Electronics
+977,Operations,Africa,Healthcare
+978,Sales,Africa,Clothing
+979,R&D,Africa,Healthcare
+980,Operations,North America,Electronics
+981,Operations,Africa,Software
+982,R&D,Africa,Electronics
+983,Sales,North America,Clothing
+984,Sales,North America,Software
+985,R&D,South America,Furniture
+986,HR,South America,Furniture
+987,Sales,Africa,Healthcare
+988,Marketing,South America,Healthcare
+989,Operations,Africa,Healthcare
+990,Marketing,South America,Healthcare
+991,Marketing,Africa,Healthcare
+992,Operations,Africa,Healthcare
+993,R&D,South America,Electronics
+994,Marketing,North America,Software
+995,Marketing,North America,Healthcare
+996,Marketing,Africa,Healthcare
+997,Sales,Africa,Healthcare
+998,Marketing,Africa,Clothing
+999,Marketing,Africa,Healthcare
+1000,Sales,Africa,Electronics
+1001,R&D,North America,Healthcare
+1002,Operations,Africa,Software
+1003,Sales,North America,Healthcare
+1004,Operations,Europe,Healthcare
+1005,Operations,Asia-Pacific,Electronics
+1006,R&D,Africa,Furniture
+1007,Operations,Asia-Pacific,Electronics
+1008,Marketing,Asia-Pacific,Software
+1009,Sales,Africa,Clothing
+1010,R&D,Europe,Healthcare
+1011,HR,Asia-Pacific,Electronics
+1012,Sales,North America,Healthcare
+1013,R&D,Africa,Healthcare
+1014,HR,Africa,Healthcare
+1015,R&D,South America,Healthcare
+1016,R&D,Africa,Healthcare
+1017,R&D,Europe,Software
+1018,R&D,South America,Healthcare
+1019,R&D,Asia-Pacific,Healthcare
+1020,Sales,Asia-Pacific,Software
+1021,Marketing,North America,Software
+1022,Marketing,Asia-Pacific,Healthcare
+1023,R&D,Africa,Clothing
+1024,R&D,Africa,Healthcare
+1025,Sales,Africa,Clothing
+1026,Marketing,South America,Furniture
+1027,R&D,Asia-Pacific,Clothing
+1028,Operations,Africa,Electronics
+1029,R&D,Africa,Healthcare
+1030,R&D,Africa,Healthcare
+1031,HR,Asia-Pacific,Healthcare
+1032,R&D,Africa,Software
+1033,R&D,North America,Software
+1034,Sales,Africa,Software
+1035,R&D,Africa,Healthcare
+1036,Marketing,Africa,Healthcare
+1037,R&D,Africa,Healthcare
+1038,R&D,Europe,Healthcare
+1039,R&D,North America,Furniture
+1040,R&D,Europe,Healthcare
+1041,R&D,Europe,Healthcare
+1042,Sales,Asia-Pacific,Electronics
+1043,R&D,Africa,Furniture
+1044,Sales,Africa,Electronics
+1045,Marketing,Africa,Software
+1046,Sales,North America,Software
+1047,R&D,North America,Clothing
+1048,Sales,South America,Furniture
+1049,Marketing,Africa,Healthcare
+1050,R&D,North America,Healthcare
+1051,Sales,Africa,Clothing
+1052,R&D,Asia-Pacific,Electronics
+1053,Sales,Africa,Software
+1054,Marketing,Africa,Furniture
+1055,Sales,North America,Healthcare
+1056,Sales,Asia-Pacific,Healthcare
+1057,Sales,Asia-Pacific,Electronics
+1058,Marketing,Africa,Electronics
+1059,Marketing,Europe,Clothing
+1060,R&D,Africa,Software
+1061,R&D,North America,Software
+1062,R&D,North America,Healthcare
+1063,Sales,North America,Furniture
+1064,Sales,Africa,Electronics
+1065,R&D,Europe,Clothing
+1066,Marketing,Asia-Pacific,Healthcare
+1067,Sales,North America,Healthcare
+1068,R&D,Africa,Clothing
+1069,Marketing,South America,Healthcare
+1070,R&D,Asia-Pacific,Electronics
+1071,R&D,North America,Healthcare
+1072,R&D,Europe,Electronics
+1073,R&D,North America,Healthcare
+1074,R&D,Africa,Healthcare
+1075,R&D,Africa,Healthcare
+1076,Operations,Africa,Healthcare
+1077,R&D,Africa,Furniture
+1078,HR,Africa,Furniture
+1079,HR,Asia-Pacific,Electronics
+1080,R&D,South America,Healthcare
+1081,R&D,North America,Healthcare
+1082,R&D,Africa,Clothing
+1083,Marketing,Africa,Electronics
+1084,Marketing,North America,Electronics
+1085,R&D,Europe,Electronics
+1086,R&D,North America,Healthcare
+1087,Operations,Africa,Clothing
+1088,Marketing,Africa,Healthcare
+1089,R&D,North America,Healthcare
+1090,Operations,Africa,Electronics
+1091,Sales,Asia-Pacific,Clothing
+1092,R&D,Europe,Healthcare
+1093,Operations,Europe,Clothing
+1094,R&D,Africa,Electronics
+1095,HR,Africa,Healthcare
+1096,R&D,Asia-Pacific,Clothing
+1097,Marketing,Africa,Healthcare
+1098,R&D,Europe,Clothing
+1099,R&D,North America,Healthcare
+1100,R&D,Europe,Furniture
+1101,Marketing,South America,Electronics
+1102,R&D,Africa,Healthcare
+1103,Operations,North America,Healthcare
+1104,R&D,North America,Healthcare
+1105,Marketing,North America,Electronics
+1106,Operations,Africa,Electronics
+1107,HR,Asia-Pacific,Clothing
+1108,R&D,Africa,Healthcare
+1109,R&D,Africa,Electronics
+1110,R&D,Africa,Healthcare
+1111,Operations,North America,Clothing
+1112,Marketing,South America,Clothing
+1113,Sales,Africa,Clothing
+1114,Operations,Asia-Pacific,Software
+1115,Sales,North America,Furniture
+1116,R&D,Africa,Electronics
+1117,Operations,Africa,Electronics
+1118,HR,North America,Healthcare
+1119,R&D,Africa,Electronics
+1120,R&D,North America,Healthcare
+1121,HR,Asia-Pacific,Healthcare
+1122,Sales,Asia-Pacific,Healthcare
+1123,Operations,Africa,Electronics
+1124,Operations,Africa,Healthcare
+1125,Sales,Africa,Clothing
+1126,Marketing,Africa,Healthcare
+1127,R&D,South America,Healthcare
+1128,Marketing,North America,Software
+1129,R&D,Africa,Healthcare
+1130,Sales,Europe,Healthcare
+1131,HR,Europe,Healthcare
+1132,R&D,Europe,Software
+1133,HR,Europe,Electronics
+1134,Sales,Africa,Furniture
+1135,R&D,Europe,Clothing
+1136,Marketing,Europe,Software
+1137,Sales,North America,Software
+1138,Sales,Europe,Healthcare
+1139,Sales,South America,Software
+1140,Marketing,Asia-Pacific,Healthcare
+1141,R&D,Asia-Pacific,Healthcare
+1142,Marketing,Africa,Healthcare
+1143,Sales,Africa,Healthcare
+1144,Operations,North America,Healthcare
+1145,Sales,North America,Healthcare
+1146,R&D,South America,Healthcare
+1147,R&D,Africa,Healthcare
+1148,Sales,South America,Healthcare
+1149,R&D,North America,Healthcare
+1150,R&D,North America,Healthcare
+1151,Marketing,Africa,Software
+1152,R&D,Asia-Pacific,Healthcare
+1153,Marketing,Europe,Clothing
+1154,Operations,Africa,Healthcare
+1155,Operations,Africa,Furniture
+1156,Sales,North America,Software
+1157,Operations,Africa,Clothing
+1158,R&D,Africa,Furniture
+1159,Sales,North America,Furniture
+1160,R&D,Europe,Clothing
+1161,R&D,Asia-Pacific,Furniture
+1162,R&D,Asia-Pacific,Furniture
+1163,R&D,Africa,Healthcare
+1164,R&D,South America,Clothing
+1165,Sales,Africa,Healthcare
+1166,R&D,Europe,Electronics
+1167,Sales,Asia-Pacific,Electronics
+1168,Marketing,North America,Healthcare
+1169,R&D,Europe,Electronics
+1170,Operations,North America,Software
+1171,R&D,Europe,Electronics
+1172,R&D,Europe,Healthcare
+1173,Sales,Africa,Electronics
+1174,R&D,Africa,Healthcare
+1175,Marketing,Asia-Pacific,Clothing
+1176,Sales,North America,Electronics
+1177,Operations,Europe,Electronics
+1178,R&D,Africa,Healthcare
+1179,R&D,Africa,Healthcare
+1180,R&D,Africa,Healthcare
+1181,Sales,Europe,Electronics
+1182,R&D,Europe,Healthcare
+1183,R&D,Asia-Pacific,Furniture
+1184,Marketing,Africa,Clothing
+1185,R&D,Asia-Pacific,Healthcare
+1186,R&D,North America,Software
+1187,Sales,Africa,Electronics
+1188,Marketing,Africa,Electronics
+1189,R&D,Europe,Healthcare
+1190,R&D,South America,Healthcare
+1191,R&D,Africa,Software
+1192,Sales,North America,Furniture
+1193,Operations,Africa,Software
+1194,R&D,Europe,Healthcare
+1195,Sales,Europe,Electronics
+1196,R&D,Europe,Healthcare
+1197,HR,Europe,Healthcare
+1198,HR,North America,Healthcare
+1199,HR,Africa,Furniture
+1200,Marketing,Asia-Pacific,Electronics
+1201,HR,Asia-Pacific,Software
+1202,R&D,Asia-Pacific,Healthcare
+1203,Operations,North America,Healthcare
+1204,Operations,North America,Software
+1205,HR,Asia-Pacific,Software
+1206,Marketing,South America,Electronics
+1207,Marketing,Africa,Healthcare
+1208,HR,North America,Clothing
+1209,R&D,Asia-Pacific,Software
+1210,R&D,Europe,Healthcare
+1211,Marketing,Europe,Furniture
+1212,R&D,Africa,Electronics
+1213,Marketing,Africa,Healthcare
+1214,Operations,Africa,Healthcare
+1215,Marketing,Asia-Pacific,Healthcare
+1216,Operations,Europe,Clothing
+1217,R&D,Africa,Clothing
+1218,Operations,Europe,Healthcare
+1219,R&D,Africa,Furniture
+1220,Sales,Europe,Clothing
+1221,Sales,Asia-Pacific,Healthcare
+1222,R&D,Asia-Pacific,Electronics
+1223,Marketing,North America,Electronics
+1224,Sales,North America,Healthcare
+1225,Marketing,Africa,Healthcare
+1226,Marketing,Europe,Healthcare
+1227,R&D,North America,Healthcare
+1228,Operations,Africa,Software
+1229,R&D,South America,Healthcare
+1230,Operations,Asia-Pacific,Software
+1231,Sales,Africa,Healthcare
+1232,R&D,Africa,Furniture
+1233,R&D,Africa,Electronics
+1234,Operations,Africa,Healthcare
+1235,Operations,Africa,Healthcare
+1236,R&D,South America,Furniture
+1237,R&D,Africa,Healthcare
+1238,Operations,Africa,Clothing
+1239,R&D,North America,Healthcare
+1240,HR,Africa,Software
+1241,Sales,South America,Healthcare
+1242,Sales,Africa,Healthcare
+1243,Operations,South America,Software
+1244,R&D,Asia-Pacific,Healthcare
+1245,R&D,South America,Clothing
+1246,Sales,North America,Electronics
+1247,HR,Asia-Pacific,Software
+1248,Sales,Asia-Pacific,Healthcare
+1249,R&D,Europe,Healthcare
+1250,R&D,Europe,Healthcare
+1251,Operations,Africa,Healthcare
+1252,Sales,Europe,Clothing
+1253,R&D,Africa,Clothing
+1254,R&D,Africa,Healthcare
+1255,Marketing,Africa,Healthcare
+1256,Marketing,South America,Electronics
+1257,Operations,Africa,Healthcare
+1258,Operations,Africa,Clothing
+1259,Operations,Europe,Healthcare
+1260,R&D,Africa,Healthcare
+1261,Operations,Asia-Pacific,Clothing
+1262,R&D,North America,Software
+1263,R&D,South America,Software
+1264,Marketing,North America,Clothing
+1265,Operations,Europe,Healthcare
+1266,R&D,South America,Electronics
+1267,Sales,North America,Healthcare
+1268,R&D,Asia-Pacific,Clothing
+1269,R&D,North America,Clothing
+1270,R&D,Europe,Healthcare
+1271,R&D,Africa,Healthcare
+1272,HR,Europe,Furniture
+1273,Marketing,Africa,Healthcare
+1274,Operations,Europe,Healthcare
+1275,Sales,Europe,Clothing
+1276,Operations,Africa,Clothing
+1277,Operations,South America,Healthcare
+1278,Sales,Africa,Electronics
+1279,Marketing,Africa,Healthcare
+1280,Marketing,Asia-Pacific,Furniture
+1281,Sales,Africa,Healthcare
+1282,R&D,South America,Electronics
+1283,HR,South America,Clothing
+1284,HR,Asia-Pacific,Healthcare
+1285,R&D,Africa,Clothing
+1286,Sales,Africa,Healthcare
+1287,R&D,Africa,Healthcare
+1288,Marketing,North America,Healthcare
+1289,Marketing,North America,Clothing
+1290,R&D,Europe,Healthcare
+1291,R&D,South America,Clothing
+1292,R&D,Africa,Electronics
+1293,R&D,Africa,Software
+1294,R&D,Europe,Software
+1295,HR,North America,Electronics
+1296,Operations,Africa,Healthcare
+1297,R&D,Europe,Healthcare
+1298,Marketing,Africa,Healthcare
+1299,Sales,Africa,Electronics
+1300,R&D,North America,Healthcare
+1301,R&D,Africa,Electronics
+1302,HR,Africa,Furniture
+1303,Marketing,Africa,Healthcare
+1304,R&D,Africa,Electronics
+1305,R&D,Europe,Software
+1306,Sales,Europe,Software
+1307,Sales,Europe,Electronics
+1308,R&D,South America,Furniture
+1309,HR,North America,Healthcare
+1310,Sales,North America,Electronics
+1311,Marketing,North America,Furniture
+1312,Sales,Africa,Furniture
+1313,Marketing,Asia-Pacific,Clothing
+1314,R&D,Africa,Electronics
+1315,Sales,Africa,Healthcare
+1316,R&D,Africa,Healthcare
+1317,R&D,Asia-Pacific,Healthcare
+1318,R&D,Asia-Pacific,Electronics
+1319,R&D,Africa,Healthcare
+1320,Sales,North America,Clothing
+1321,HR,Asia-Pacific,Healthcare
+1322,R&D,North America,Healthcare
+1323,Marketing,North America,Furniture
+1324,R&D,Europe,Healthcare
+1325,R&D,Europe,Healthcare
+1326,Sales,Africa,Healthcare
+1327,HR,Africa,Healthcare
+1328,Marketing,Europe,Clothing
+1329,R&D,North America,Clothing
+1330,Operations,North America,Electronics
+1331,Marketing,North America,Healthcare
+1332,R&D,North America,Healthcare
+1333,Sales,Africa,Electronics
+1334,R&D,Africa,Healthcare
+1335,HR,Asia-Pacific,Furniture
+1336,R&D,Africa,Electronics
+1337,R&D,Africa,Electronics
+1338,Operations,Africa,Clothing
+1339,Operations,Africa,Healthcare
+1340,Sales,Europe,Electronics
+1341,Sales,Africa,Electronics
+1342,R&D,North America,Healthcare
+1343,Marketing,Africa,Healthcare
+1344,Sales,Asia-Pacific,Healthcare
+1345,R&D,South America,Healthcare
+1346,R&D,Africa,Clothing
+1347,R&D,Africa,Clothing
+1348,Sales,Europe,Healthcare
+1349,Marketing,South America,Healthcare
+1350,Marketing,Africa,Healthcare
+1351,Sales,South America,Healthcare
+1352,Operations,Asia-Pacific,Software
+1353,Marketing,Asia-Pacific,Clothing
+1354,R&D,Europe,Furniture
+1355,R&D,Africa,Healthcare
+1356,Sales,Africa,Clothing
+1357,R&D,Africa,Electronics
+1358,R&D,Africa,Electronics
+1359,R&D,Africa,Clothing
+1360,R&D,Asia-Pacific,Software
+1361,R&D,North America,Healthcare
+1362,R&D,Asia-Pacific,Healthcare
+1363,R&D,Africa,Software
+1364,Marketing,Africa,Electronics
+1365,Marketing,Africa,Software
+1366,R&D,Europe,Clothing
+1367,R&D,Europe,Clothing
+1368,R&D,Africa,Software
+1369,R&D,Africa,Healthcare
+1370,R&D,Africa,Healthcare
+1371,HR,Europe,Healthcare
+1372,Marketing,Africa,Software
+1373,R&D,Africa,Electronics
+1374,R&D,Asia-Pacific,Healthcare
+1375,HR,South America,Furniture
+1376,HR,Africa,Electronics
+1377,R&D,Asia-Pacific,Healthcare
+1378,Marketing,South America,Healthcare
+1379,Marketing,Europe,Electronics
+1380,Operations,Europe,Healthcare
+1381,R&D,Africa,Healthcare
+1382,R&D,Africa,Healthcare
+1383,R&D,Africa,Healthcare
+1384,Marketing,Africa,Electronics
+1385,Sales,Africa,Electronics
+1386,R&D,North America,Software
+1387,R&D,Africa,Healthcare
+1388,R&D,Europe,Healthcare
+1389,HR,Africa,Healthcare
+1390,R&D,Asia-Pacific,Software
+1391,R&D,Africa,Clothing
+1392,Marketing,North America,Electronics
+1393,R&D,Africa,Software
+1394,Marketing,Africa,Software
+1395,R&D,North America,Healthcare
+1396,Sales,Africa,Software
+1397,R&D,Asia-Pacific,Software
+1398,Sales,Africa,Software
+1399,Operations,Africa,Electronics
+1400,R&D,North America,Healthcare
+1401,R&D,South America,Furniture
+1402,Marketing,Africa,Software
+1403,R&D,Africa,Healthcare
+1404,Sales,Asia-Pacific,Healthcare
+1405,HR,South America,Healthcare
+1406,HR,Africa,Electronics
+1407,Marketing,Africa,Software
+1408,Sales,Europe,Software
+1409,R&D,Asia-Pacific,Healthcare
+1410,Marketing,Africa,Clothing
+1411,Sales,Africa,Clothing
+1412,Marketing,Africa,Clothing
+1413,Sales,South America,Healthcare
+1414,R&D,Asia-Pacific,Healthcare
+1415,Marketing,Europe,Clothing
+1416,R&D,Europe,Healthcare
+1417,R&D,North America,Healthcare
+1418,R&D,North America,Healthcare
+1419,R&D,South America,Software
+1420,R&D,North America,Electronics
+1421,R&D,South America,Clothing
+1422,R&D,Asia-Pacific,Healthcare
+1423,Operations,Africa,Software
+1424,R&D,Africa,Electronics
+1425,Sales,Africa,Electronics
+1426,R&D,Africa,Software
+1427,Marketing,Africa,Healthcare
+1428,R&D,North America,Healthcare
+1429,Sales,Africa,Healthcare
+1430,R&D,Africa,Furniture
+1431,Sales,Africa,Healthcare
+1432,Operations,North America,Electronics
+1433,R&D,Africa,Software
+1434,R&D,Africa,Healthcare
+1435,R&D,Asia-Pacific,Furniture
+1436,Sales,South America,Electronics
+1437,R&D,Asia-Pacific,Healthcare
+1438,Operations,North America,Healthcare
+1439,R&D,Africa,Healthcare
+1440,R&D,Europe,Healthcare
+1441,R&D,Africa,Electronics
+1442,HR,Africa,Furniture
+1443,Sales,South America,Electronics
+1444,Sales,Europe,Electronics
+1445,R&D,North America,Clothing
+1446,R&D,North America,Clothing
+1447,R&D,South America,Clothing
+1448,Sales,North America,Furniture
+1449,R&D,North America,Electronics
+1450,R&D,Europe,Clothing
+1451,Operations,North America,Healthcare
+1452,Sales,South America,Healthcare
+1453,Sales,Africa,Clothing
+1454,HR,Europe,Clothing
+1455,Operations,North America,Healthcare
+1456,Sales,Africa,Furniture
+1457,Operations,Africa,Clothing
+1458,R&D,Europe,Healthcare
+1459,Marketing,Europe,Healthcare
+1460,Marketing,Africa,Healthcare
+1461,Marketing,Africa,Healthcare
+1462,Marketing,Africa,Software
+1463,R&D,North America,Healthcare
+1464,Operations,Europe,Healthcare
+1465,Sales,Europe,Electronics
+1466,Operations,Africa,Electronics
+1467,Marketing,Africa,Healthcare
+1468,R&D,Africa,Furniture
+1469,Operations,North America,Healthcare
+1470,HR,Asia-Pacific,Healthcare
+1471,R&D,Africa,Electronics
+1472,R&D,Africa,Electronics
+1473,Sales,Europe,Clothing
+1474,Marketing,North America,Healthcare
+1475,Marketing,Europe,Healthcare
+1476,R&D,Africa,Healthcare
+1477,Marketing,Asia-Pacific,Healthcare
+1478,Marketing,Europe,Electronics
+1479,Marketing,Europe,Software
+1480,R&D,Africa,Software
+1481,Operations,North America,Furniture
+1482,HR,North America,Electronics
+1483,Operations,North America,Electronics
+1484,R&D,Asia-Pacific,Healthcare
+1485,R&D,Africa,Electronics
+1486,HR,Africa,Healthcare
+1487,R&D,Africa,Healthcare
+1488,Sales,North America,Furniture
+1489,R&D,Africa,Clothing
+1490,R&D,Africa,Healthcare
+1491,Operations,Africa,Software
+1492,R&D,Africa,Electronics
+1493,R&D,South America,Clothing
+1494,R&D,Asia-Pacific,Electronics
+1495,Marketing,Africa,Healthcare
+1496,R&D,Africa,Furniture
+1497,Operations,North America,Clothing
+1498,HR,Europe,Electronics
+1499,Marketing,Europe,Clothing
+1500,HR,Africa,Furniture
+1501,R&D,Asia-Pacific,Healthcare
+1502,R&D,Africa,Electronics
+1503,Operations,South America,Healthcare
+1504,Sales,Africa,Healthcare
+1505,R&D,Europe,Electronics
+1506,R&D,Asia-Pacific,Furniture
+1507,Marketing,North America,Software
+1508,R&D,Asia-Pacific,Healthcare
+1509,Marketing,Africa,Clothing
+1510,Operations,Europe,Electronics
+1511,Marketing,Europe,Clothing
+1512,Operations,Africa,Electronics
+1513,R&D,Asia-Pacific,Clothing
+1514,Operations,Africa,Electronics
+1515,Sales,Africa,Healthcare
+1516,Sales,Africa,Healthcare
+1517,R&D,Africa,Healthcare
+1518,Sales,Europe,Healthcare
+1519,Sales,Asia-Pacific,Software
+1520,R&D,Africa,Software
+1521,R&D,Africa,Furniture
+1522,R&D,North America,Healthcare
+1523,HR,Europe,Clothing
+1524,Operations,South America,Software
+1525,Marketing,Africa,Clothing
+1526,Operations,North America,Clothing
+1527,Operations,North America,Clothing
+1528,Sales,Asia-Pacific,Electronics
+1529,Operations,Europe,Furniture
+1530,Sales,Asia-Pacific,Furniture
+1531,Sales,Africa,Furniture
+1532,R&D,Africa,Software
+1533,R&D,Africa,Clothing
+1534,Operations,Asia-Pacific,Electronics
+1535,Marketing,North America,Healthcare
+1536,Sales,Africa,Healthcare
+1537,R&D,Africa,Software
+1538,Sales,North America,Electronics
+1539,Marketing,Africa,Clothing
+1540,R&D,North America,Healthcare
+1541,R&D,Africa,Healthcare
+1542,R&D,Africa,Healthcare
+1543,Operations,North America,Healthcare
+1544,R&D,Asia-Pacific,Software
+1545,R&D,South America,Clothing
+1546,HR,Africa,Electronics
+1547,R&D,South America,Clothing
+1548,R&D,Asia-Pacific,Clothing
+1549,Operations,Africa,Healthcare
+1550,R&D,Europe,Electronics
+1551,HR,Europe,Healthcare
+1552,Operations,Asia-Pacific,Healthcare
+1553,Sales,North America,Clothing
+1554,Operations,Africa,Healthcare
+1555,Sales,North America,Clothing
+1556,Sales,Europe,Furniture
+1557,R&D,Europe,Healthcare
+1558,Operations,North America,Clothing
+1559,R&D,Africa,Furniture
+1560,R&D,Africa,Electronics
+1561,Sales,Africa,Healthcare
+1562,Sales,North America,Electronics
+1563,R&D,Africa,Electronics
+1564,Marketing,North America,Healthcare
+1565,Sales,Europe,Healthcare
+1566,Operations,Africa,Healthcare
+1567,Marketing,North America,Healthcare
+1568,R&D,North America,Furniture
+1569,Sales,South America,Clothing
+1570,R&D,Europe,Healthcare
+1571,Operations,Asia-Pacific,Healthcare
+1572,Sales,Africa,Software
+1573,Sales,Africa,Clothing
+1574,Sales,South America,Healthcare
+1575,R&D,Africa,Healthcare
+1576,R&D,Africa,Electronics
+1577,Operations,Europe,Clothing
+1578,HR,Asia-Pacific,Clothing
+1579,Marketing,North America,Clothing
+1580,Operations,Asia-Pacific,Clothing
+1581,Operations,Europe,Healthcare
+1582,Operations,South America,Electronics
+1583,Operations,Europe,Healthcare
+1584,Operations,North America,Software
+1585,R&D,Africa,Clothing
+1586,Operations,South America,Healthcare
+1587,HR,Africa,Electronics
+1588,Sales,Asia-Pacific,Healthcare
+1589,R&D,South America,Clothing
+1590,HR,Africa,Clothing
+1591,Sales,Africa,Healthcare
+1592,Operations,Africa,Software
+1593,Operations,Africa,Software
+1594,R&D,North America,Healthcare
+1595,Sales,Africa,Clothing
+1596,Marketing,Asia-Pacific,Furniture
+1597,R&D,North America,Healthcare
+1598,Sales,Africa,Clothing
+1599,HR,Europe,Clothing
+1600,R&D,North America,Electronics
+1601,Marketing,Africa,Healthcare
+1602,R&D,Africa,Furniture
+1603,Marketing,Africa,Healthcare
+1604,HR,Africa,Clothing
+1605,Operations,Africa,Furniture
+1606,Sales,Europe,Electronics
+1607,R&D,North America,Electronics
+1608,R&D,North America,Healthcare
+1609,Sales,Africa,Healthcare
+1610,R&D,Europe,Clothing
+1611,R&D,North America,Software
+1612,Marketing,Europe,Software
+1613,R&D,South America,Healthcare
+1614,R&D,Europe,Electronics
+1615,HR,Europe,Software
+1616,Operations,South America,Healthcare
+1617,R&D,Europe,Healthcare
+1618,HR,Africa,Healthcare
+1619,Operations,Europe,Healthcare
+1620,HR,South America,Clothing
+1621,Marketing,Africa,Clothing
+1622,R&D,North America,Clothing
+1623,Operations,North America,Furniture
+1624,Sales,Africa,Healthcare
+1625,HR,South America,Software
+1626,Marketing,Africa,Electronics
+1627,R&D,North America,Healthcare
+1628,Operations,South America,Furniture
+1629,R&D,Africa,Healthcare
+1630,Sales,North America,Software
+1631,R&D,Africa,Electronics
+1632,R&D,Africa,Healthcare
+1633,Sales,South America,Clothing
+1634,R&D,North America,Furniture
+1635,R&D,Africa,Furniture
+1636,R&D,Africa,Healthcare
+1637,Sales,Europe,Healthcare
+1638,R&D,Asia-Pacific,Healthcare
+1639,R&D,North America,Healthcare
+1640,R&D,Asia-Pacific,Electronics
+1641,Marketing,South America,Healthcare
+1642,R&D,South America,Healthcare
+1643,R&D,South America,Furniture
+1644,Marketing,Africa,Electronics
+1645,Sales,Africa,Clothing
+1646,Operations,Africa,Healthcare
+1647,Sales,North America,Electronics
+1648,R&D,Asia-Pacific,Software
+1649,Operations,Europe,Software
+1650,Sales,Asia-Pacific,Furniture
+1651,R&D,Africa,Healthcare
+1652,Marketing,South America,Furniture
+1653,R&D,North America,Healthcare
+1654,Sales,Asia-Pacific,Healthcare
+1655,R&D,Asia-Pacific,Healthcare
+1656,R&D,North America,Healthcare
+1657,Marketing,Europe,Healthcare
+1658,Sales,Europe,Healthcare
+1659,Sales,Asia-Pacific,Healthcare
+1660,Sales,Europe,Clothing
+1661,R&D,Europe,Healthcare
+1662,R&D,Asia-Pacific,Clothing
+1663,Sales,North America,Software
+1664,R&D,Africa,Healthcare
+1665,Sales,Europe,Electronics
+1666,Marketing,North America,Clothing
+1667,HR,Africa,Healthcare
+1668,Operations,Africa,Healthcare
+1669,HR,Africa,Clothing
+1670,Sales,Africa,Healthcare
+1671,HR,Europe,Software
+1672,Marketing,Africa,Electronics
+1673,R&D,Europe,Software
+1674,Operations,Europe,Healthcare
+1675,Operations,Africa,Healthcare
+1676,Sales,Asia-Pacific,Software
+1677,HR,South America,Electronics
+1678,Sales,North America,Clothing
+1679,R&D,Europe,Healthcare
+1680,Marketing,North America,Healthcare
+1681,Marketing,Africa,Clothing
+1682,Marketing,North America,Healthcare
+1683,Sales,North America,Electronics
+1684,R&D,Africa,Healthcare
+1685,R&D,North America,Electronics
+1686,Marketing,Africa,Electronics
+1687,R&D,North America,Healthcare
+1688,Marketing,South America,Furniture
+1689,Operations,South America,Electronics
+1690,Operations,Africa,Furniture
+1691,R&D,North America,Healthcare
+1692,HR,North America,Clothing
+1693,R&D,North America,Clothing
+1694,R&D,Africa,Healthcare
+1695,Sales,Africa,Electronics
+1696,R&D,North America,Electronics
+1697,R&D,North America,Electronics
+1698,Sales,Africa,Software
+1699,Operations,Africa,Healthcare
+1700,Sales,South America,Electronics
+1701,Sales,Africa,Electronics
+1702,Sales,Asia-Pacific,Clothing
+1703,HR,North America,Electronics
+1704,R&D,North America,Software
+1705,R&D,Asia-Pacific,Healthcare
+1706,Sales,Asia-Pacific,Clothing
+1707,R&D,Europe,Clothing
+1708,Operations,North America,Software
+1709,R&D,Africa,Healthcare
+1710,R&D,Asia-Pacific,Healthcare
+1711,R&D,North America,Electronics
+1712,Sales,North America,Electronics
+1713,Marketing,Africa,Furniture
+1714,Operations,Africa,Software
+1715,Marketing,Africa,Furniture
+1716,R&D,Africa,Furniture
+1717,Sales,North America,Healthcare
+1718,R&D,Africa,Healthcare
+1719,Marketing,Europe,Healthcare
+1720,Operations,Africa,Electronics
+1721,Marketing,Africa,Software
+1722,Sales,North America,Electronics
+1723,R&D,South America,Healthcare
+1724,Sales,Africa,Electronics
+1725,Sales,Europe,Healthcare
+1726,R&D,North America,Software
+1727,Operations,Africa,Healthcare
+1728,Sales,Asia-Pacific,Software
+1729,R&D,North America,Healthcare
+1730,Sales,Africa,Electronics
+1731,Marketing,Asia-Pacific,Furniture
+1732,R&D,North America,Electronics
+1733,R&D,North America,Healthcare
+1734,Operations,Asia-Pacific,Healthcare
+1735,R&D,Africa,Electronics
+1736,Sales,South America,Clothing
+1737,Marketing,Africa,Healthcare
+1738,R&D,North America,Clothing
+1739,Marketing,North America,Electronics
+1740,Sales,North America,Healthcare
+1741,HR,Europe,Software
+1742,R&D,Africa,Software
+1743,Sales,North America,Electronics
+1744,Sales,North America,Furniture
+1745,Sales,North America,Clothing
+1746,Marketing,Europe,Electronics
+1747,R&D,Europe,Healthcare
+1748,Marketing,Africa,Electronics
+1749,R&D,Europe,Electronics
+1750,Operations,Africa,Healthcare
+1751,Sales,Asia-Pacific,Furniture
+1752,R&D,Asia-Pacific,Furniture
+1753,R&D,Europe,Software
+1754,R&D,Africa,Electronics
+1755,Sales,Africa,Furniture
+1756,Sales,Asia-Pacific,Healthcare
+1757,R&D,Europe,Healthcare
+1758,R&D,Africa,Clothing
+1759,R&D,Asia-Pacific,Healthcare
+1760,Operations,Africa,Healthcare
+1761,HR,Africa,Healthcare
+1762,HR,Europe,Healthcare
+1763,R&D,South America,Clothing
+1764,R&D,Europe,Healthcare
+1765,R&D,Europe,Software
+1766,R&D,Asia-Pacific,Healthcare
+1767,R&D,Africa,Electronics
+1768,R&D,Africa,Clothing
+1769,R&D,North America,Healthcare
+1770,R&D,South America,Furniture
+1771,Marketing,Africa,Furniture
+1772,Operations,North America,Healthcare
+1773,R&D,Europe,Healthcare
+1774,HR,North America,Clothing
+1775,R&D,North America,Healthcare
+1776,HR,Asia-Pacific,Healthcare
+1777,HR,North America,Healthcare
+1778,Marketing,Africa,Healthcare
+1779,HR,South America,Electronics
+1780,HR,Europe,Healthcare
+1781,Marketing,Africa,Clothing
+1782,R&D,Africa,Clothing
+1783,Marketing,Africa,Clothing
+1784,R&D,Africa,Electronics
+1785,Sales,Europe,Clothing
+1786,Operations,Europe,Electronics
+1787,R&D,Asia-Pacific,Healthcare
+1788,R&D,South America,Healthcare
+1789,Sales,Africa,Healthcare
+1790,Sales,Africa,Healthcare
+1791,Marketing,South America,Electronics
+1792,R&D,Africa,Healthcare
+1793,Operations,Asia-Pacific,Clothing
+1794,R&D,Asia-Pacific,Healthcare
+1795,Marketing,Europe,Software
+1796,R&D,Asia-Pacific,Electronics
+1797,Marketing,Africa,Healthcare
+1798,Marketing,South America,Healthcare
+1799,R&D,North America,Healthcare
+1800,Sales,Africa,Furniture
+1801,Marketing,South America,Healthcare
+1802,R&D,Africa,Clothing
+1803,Operations,Africa,Software
+1804,R&D,South America,Furniture
+1805,HR,North America,Clothing
+1806,R&D,North America,Healthcare
+1807,Sales,Africa,Clothing
+1808,R&D,North America,Healthcare
+1809,R&D,Asia-Pacific,Software
+1810,HR,North America,Healthcare
+1811,Operations,North America,Electronics
+1812,Sales,Africa,Healthcare
+1813,R&D,Africa,Healthcare
+1814,R&D,Asia-Pacific,Software
+1815,R&D,Asia-Pacific,Electronics
+1816,Operations,Europe,Healthcare
+1817,Sales,Asia-Pacific,Healthcare
+1818,Marketing,South America,Software
+1819,R&D,Asia-Pacific,Healthcare
+1820,R&D,Europe,Clothing
+1821,Sales,Africa,Furniture
+1822,Sales,Africa,Software
+1823,R&D,Africa,Clothing
+1824,Marketing,Asia-Pacific,Furniture
+1825,HR,Africa,Clothing
+1826,R&D,Africa,Clothing
+1827,Sales,North America,Healthcare
+1828,R&D,North America,Software
+1829,Marketing,North America,Electronics
+1830,Sales,Europe,Clothing
+1831,Sales,North America,Software
+1832,Marketing,Africa,Furniture
+1833,R&D,Africa,Healthcare
+1834,R&D,North America,Furniture
+1835,Sales,Africa,Electronics
+1836,Operations,Africa,Furniture
+1837,R&D,North America,Electronics
+1838,R&D,South America,Healthcare
+1839,R&D,North America,Software
+1840,Marketing,Europe,Healthcare
+1841,Marketing,Europe,Healthcare
+1842,Marketing,Europe,Software
+1843,HR,Africa,Clothing
+1844,Sales,Asia-Pacific,Healthcare
+1845,R&D,Europe,Healthcare
+1846,HR,North America,Clothing
+1847,Operations,Africa,Furniture
+1848,R&D,Africa,Electronics
+1849,R&D,North America,Healthcare
+1850,Marketing,Asia-Pacific,Healthcare
+1851,Sales,Europe,Software
+1852,R&D,North America,Furniture
+1853,Sales,North America,Furniture
+1854,R&D,Africa,Healthcare
+1855,R&D,Africa,Software
+1856,Marketing,Europe,Electronics
+1857,R&D,Europe,Software
+1858,Operations,North America,Clothing
+1859,R&D,Africa,Clothing
+1860,R&D,North America,Healthcare
+1861,Marketing,Asia-Pacific,Healthcare
+1862,R&D,North America,Clothing
+1863,R&D,Africa,Software
+1864,Operations,Africa,Software
+1865,R&D,Europe,Electronics
+1866,HR,Africa,Healthcare
+1867,Marketing,Europe,Furniture
+1868,R&D,North America,Healthcare
+1869,R&D,Asia-Pacific,Electronics
+1870,Operations,North America,Healthcare
+1871,R&D,Africa,Electronics
+1872,Marketing,North America,Healthcare
+1873,Sales,Africa,Healthcare
+1874,Operations,South America,Healthcare
+1875,R&D,North America,Healthcare
+1876,Marketing,South America,Healthcare
+1877,Sales,Africa,Furniture
+1878,Sales,North America,Furniture
+1879,R&D,Asia-Pacific,Healthcare
+1880,R&D,Africa,Healthcare
+1881,Operations,Europe,Software
+1882,Operations,South America,Healthcare
+1883,R&D,South America,Healthcare
+1884,R&D,Africa,Clothing
+1885,R&D,Europe,Furniture
+1886,Sales,Asia-Pacific,Healthcare
+1887,R&D,Europe,Software
+1888,Sales,North America,Electronics
+1889,Operations,Asia-Pacific,Software
+1890,Marketing,North America,Software
+1891,Marketing,Asia-Pacific,Clothing
+1892,R&D,Europe,Healthcare
+1893,R&D,Africa,Healthcare
+1894,R&D,North America,Software
+1895,Sales,Africa,Healthcare
+1896,HR,Europe,Furniture
+1897,R&D,South America,Electronics
+1898,R&D,Africa,Clothing
+1899,HR,Africa,Healthcare
+1900,Sales,Africa,Electronics
+1901,Operations,Africa,Software
+1902,R&D,North America,Furniture
+1903,HR,Europe,Software
+1904,HR,Africa,Healthcare
+1905,Sales,Africa,Electronics
+1906,R&D,Africa,Healthcare
+1907,R&D,Africa,Healthcare
+1908,Sales,Europe,Electronics
+1909,R&D,Africa,Healthcare
+1910,R&D,South America,Clothing
+1911,Marketing,North America,Clothing
+1912,R&D,Europe,Clothing
+1913,R&D,Asia-Pacific,Clothing
+1914,HR,South America,Clothing
+1915,R&D,Africa,Healthcare
+1916,Sales,Africa,Healthcare
+1917,Marketing,North America,Software
+1918,Sales,Africa,Healthcare
+1919,R&D,North America,Software
+1920,R&D,Europe,Healthcare
+1921,R&D,Asia-Pacific,Electronics
+1922,R&D,Africa,Healthcare
+1923,HR,Europe,Healthcare
+1924,R&D,Africa,Electronics
+1925,Sales,Asia-Pacific,Electronics
+1926,R&D,Africa,Clothing
+1927,HR,Europe,Healthcare
+1928,Operations,Africa,Clothing
+1929,Operations,Asia-Pacific,Clothing
+1930,Marketing,Africa,Electronics
+1931,R&D,Africa,Healthcare
+1932,HR,Asia-Pacific,Healthcare
+1933,Marketing,Africa,Software
+1934,Marketing,Europe,Healthcare
+1935,Marketing,Asia-Pacific,Electronics
+1936,R&D,Africa,Furniture
+1937,HR,Africa,Healthcare
+1938,R&D,Africa,Electronics
+1939,R&D,North America,Software
+1940,HR,Africa,Healthcare
+1941,Sales,Africa,Healthcare
+1942,Marketing,Africa,Electronics
+1943,Marketing,Africa,Software
+1944,R&D,Africa,Clothing
+1945,R&D,Europe,Electronics
+1946,Operations,North America,Healthcare
+1947,Operations,Africa,Healthcare
+1948,Operations,South America,Clothing
+1949,Operations,South America,Electronics
+1950,Marketing,Africa,Healthcare
+1951,Sales,Asia-Pacific,Healthcare
+1952,Sales,Asia-Pacific,Furniture
+1953,R&D,North America,Healthcare
+1954,Operations,Africa,Clothing
+1955,Sales,Africa,Healthcare
+1956,R&D,Africa,Software
+1957,R&D,South America,Software
+1958,R&D,North America,Electronics
+1959,R&D,Europe,Healthcare
+1960,Operations,Africa,Healthcare
+1961,HR,South America,Healthcare
+1962,Marketing,Africa,Clothing
+1963,HR,South America,Healthcare
+1964,Marketing,Africa,Healthcare
+1965,R&D,Asia-Pacific,Healthcare
+1966,Operations,North America,Electronics
+1967,Operations,South America,Healthcare
+1968,Sales,Asia-Pacific,Electronics
+1969,HR,Europe,Healthcare
+1970,Operations,Europe,Electronics
+1971,R&D,Asia-Pacific,Software
+1972,R&D,Africa,Clothing
+1973,R&D,North America,Healthcare
+1974,Operations,Africa,Healthcare
+1975,Sales,Africa,Healthcare
+1976,Marketing,Africa,Healthcare
+1977,Operations,Europe,Furniture
+1978,Operations,Africa,Healthcare
+1979,Operations,North America,Healthcare
+1980,Operations,North America,Electronics
+1981,Operations,South America,Furniture
+1982,Marketing,Europe,Electronics
+1983,HR,Africa,Electronics
+1984,Operations,Africa,Healthcare
+1985,Marketing,South America,Electronics
+1986,HR,Asia-Pacific,Software
+1987,R&D,Africa,Healthcare
+1988,R&D,Europe,Clothing
+1989,Marketing,Africa,Healthcare
+1990,Sales,North America,Healthcare
+1991,R&D,Europe,Healthcare
+1992,HR,Africa,Healthcare
+1993,HR,Africa,Healthcare
+1994,R&D,Asia-Pacific,Healthcare
+1995,R&D,Africa,Software
+1996,HR,Africa,Clothing
+1997,R&D,Europe,Healthcare
+1998,Marketing,Africa,Software
+1999,Operations,South America,Healthcare
+2000,R&D,Asia-Pacific,Healthcare
