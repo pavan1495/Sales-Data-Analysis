@@ -43,9 +43,9 @@ A data analytics project using SQL and Power BI to clean, transform, and visuali
 
  🍩 Pie chart → Revenue by regions
  
- 📊 Bar chart → Profit by category & Top performing product line
+ 📊 Bar chart → Most Profitable Categories & Top performing product line
 
- 📉 Line chart → Monthly revenue trend
+ 📉 Line chart → Revenue Fluctuations Across the Year
 
  🎛️ Interactivity :
 
@@ -53,13 +53,13 @@ A data analytics project using SQL and Power BI to clean, transform, and visuali
 
  🔍 Key Insights :
 
- 1. Total Revenue by Regions - Africa region contributes the highest revenue compared to other regions.
+ 1. Total Revenue by Regions - Africa contributes ~41% of total revenue compared to other regions.
 
- 2. Total Profit by Categories -  The R&D category generates the highest profit, which is almost double compared to sales category.
+ 2. Most Profitable Categories -  R&D generates highest profit (8.3M).
 
- 3. Top & Bottom Product line by performance - The Healthcare product line is the most profitable among all five product lines, while Furniture ranks the lowest.
+ 3. Top & Bottom Product line by performance - Healthcare is the top-performing product line.
 
- 4. Monthly Revenue Trend - The Monthly revenue trend shows a peak in April, followed by a stedy decline, with a slight recovery towards the end of the year.
+ 4. Revenue Fluctuations Across the Year - Revenue peaks in April and dips in February.
 
 
 🚀 How to Run the Project ⚙️ : 
